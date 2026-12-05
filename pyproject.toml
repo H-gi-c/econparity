@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "econparity"
+version = "0.1.0"
+description = "Check that a regression gives the same answer in Stata, R and Python, and explain why it doesn't."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Honggi Chae" }]
+requires-python = ">=3.8"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+keywords = ["econometrics", "stata", "fixest", "pyfixest", "replication", "reproducibility"]
+
+[project.scripts]
+econparity = "econparity.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
